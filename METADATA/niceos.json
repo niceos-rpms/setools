@@ -1,0 +1,116 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:selinuxproject:selinux:*:*:*:*:*:*:*:*",
+      "reason": "github SELinuxProject/selinux"
+    },
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:selinuxproject:setools:*:*:*:*:*:*:*:*",
+      "reason": "github SELinuxProject/setools"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:setools:setools:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "cython3",
+      "libselinux-devel",
+      "python3-devel",
+      "python3-setuptools"
+    ],
+    "Requires": [
+      "libselinux",
+      "libsepol",
+      "python3",
+      "python3-networkx"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/setools@4.6.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "eff1fc4c315aee17b91a8f1bea397f4093a5beada4cf467f77b1f3b231878a5a",
+  "metadata_format": 2,
+  "package_dir": "setools",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/setools.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "setools-4.6.0.tar.bz2",
+        "gost12": "7a09721285db4b0f660d05b8884a79986b402a9a5c2dc8439e0328e0616864c4",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "setools-4.6.0.tar.bz2",
+        "remote_url": "https://github.com/SELinuxProject/setools/releases/download/4.6.0/setools-4.6.0.tar.bz2",
+        "sha256": "97319aabaf9d4237841ee60dcc9b2f291e73a761f317fd13e293ea2367d5806c",
+        "size": 262758,
+        "token": "https://github.com/SELinuxProject/setools/releases/download/4.6.0/setools-4.6.0.tar.bz2",
+        "wanted": "setools-4.6.0.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "4.6.0-1",
+    "gost12": "4839c1ac1469c3bfbe701479abf794521b51588261b910aa140e30b4b283641d",
+    "license": "GPL-2.0-only AND LGPL-2.1-only",
+    "name_tag": "setools",
+    "preprocessed_sha256": "c7b6f4678de63114ab2a5dc3559cfd9418b082ba682e1980b62e4159d262d343",
+    "release": "1",
+    "sha256": "b13fbcd518419ec6de025e88d82e4bf76491d836044b6d908a8b00d037128f19",
+    "summary": "A set of tools for analyzing and managing SELinux security policies",
+    "url": "https://github.com/SELinuxProject/selinux/wiki",
+    "version": "4.6.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "SELinuxProject/selinux",
+      "SELinuxProject/setools"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

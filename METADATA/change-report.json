@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "setools",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "4.6.0-1",
+        "old": "4.6.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "setools",
+        "old": "setools"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "4.6.0",
+        "old": "4.6.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "setools-4.6.0.tar.bz2"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "b13fbcd518419ec6de025e88d82e4bf76491d836044b6d908a8b00d037128f19",
+      "exists_in_core": true,
+      "new_sha256": "b13fbcd518419ec6de025e88d82e4bf76491d836044b6d908a8b00d037128f19",
+      "old_lock_sha256": "b13fbcd518419ec6de025e88d82e4bf76491d836044b6d908a8b00d037128f19"
+    },
+    "spec_file": "setools.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "setools",
+  "run_id": "20260427T175349Z"
+}

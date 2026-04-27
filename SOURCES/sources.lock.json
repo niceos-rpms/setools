@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "setools-4.6.0.tar.bz2",
+      "gost12": "7a09721285db4b0f660d05b8884a79986b402a9a5c2dc8439e0328e0616864c4",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "setools-4.6.0.tar.bz2",
+      "remote_url": "https://github.com/SELinuxProject/setools/releases/download/4.6.0/setools-4.6.0.tar.bz2",
+      "sha256": "97319aabaf9d4237841ee60dcc9b2f291e73a761f317fd13e293ea2367d5806c",
+      "size": 262758,
+      "token": "https://github.com/SELinuxProject/setools/releases/download/4.6.0/setools-4.6.0.tar.bz2",
+      "wanted": "setools-4.6.0.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "setools",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.6.0-1",
+    "name": "setools",
+    "release": "1",
+    "version": "4.6.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "setools.spec",
+    "gost12": "4839c1ac1469c3bfbe701479abf794521b51588261b910aa140e30b4b283641d",
+    "preprocessed_sha256": "c7b6f4678de63114ab2a5dc3559cfd9418b082ba682e1980b62e4159d262d343",
+    "sha256": "b13fbcd518419ec6de025e88d82e4bf76491d836044b6d908a8b00d037128f19"
+  }
+}

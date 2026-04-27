@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/SELinuxProject/selinux/wiki"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only AND LGPL-2.1-only"
+          }
+        }
+      ],
+      "name": "setools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "setools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.6.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b13fbcd518419ec6de025e88d82e4bf76491d836044b6d908a8b00d037128f19"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "eff1fc4c315aee17b91a8f1bea397f4093a5beada4cf467f77b1f3b231878a5a"
+        }
+      ],
+      "purl": "pkg:rpm/setools@4.6.0-1",
+      "type": "library",
+      "version": "4.6.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "97319aabaf9d4237841ee60dcc9b2f291e73a761f317fd13e293ea2367d5806c"
+        }
+      ],
+      "name": "setools-4.6.0.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/SELinuxProject/setools/releases/download/4.6.0/setools-4.6.0.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "setools-4.6.0.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/SELinuxProject/selinux/wiki"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only AND LGPL-2.1-only"
+          }
+        }
+      ],
+      "name": "setools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "setools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.6.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b13fbcd518419ec6de025e88d82e4bf76491d836044b6d908a8b00d037128f19"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "eff1fc4c315aee17b91a8f1bea397f4093a5beada4cf467f77b1f3b231878a5a"
+        }
+      ],
+      "purl": "pkg:rpm/setools@4.6.0-1",
+      "type": "library",
+      "version": "4.6.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
